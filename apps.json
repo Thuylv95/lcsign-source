@@ -1,7 +1,7 @@
 
 {
-  "name": "FAKER IPA",
-  "identifier": "vn.thuylv95.fakeripa.source",
-  "sourceURL": "https://thuylv95.github.io/lcsign-source/apps.json",
+  "name": "FAKER IPA VIP",
+  "identifier": "com.fakeripa.vip.source",
+  "sourceURL": "https://fakeripa-vip.pages.dev",
   "apps": []
 }
