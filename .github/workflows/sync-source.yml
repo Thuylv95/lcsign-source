@@ -1,0 +1,32 @@
+name: Sync FAKER IPA VIP
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: lcsign-pages
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/configure-pages@v5
+      - name: Generate catalog from public releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 sync_source.py
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - name: Deploy catalog
+        id: deployment
+        uses: actions/deploy-pages@v4
