@@ -3,5 +3,15 @@
   "name": "FAKER IPA VIP",
   "identifier": "com.fakeripa.vip.source",
   "sourceURL": "https://fakeripa-vip.pages.dev",
-  "apps": []
+  "apps": [
+    {
+      "name": "IntElux",
+      "bundleIdentifier": "com.intEluxMobileIOS",
+      "version": "1.0.50",
+      "versionDate": "2026-12-13",
+      "localizedDescription": "Ban cap nhat R23",
+      "downloadURL": "https://github.com/Thuylv95/ipa-download/releases/download/v6-r23/IntElux_1.0.50_Key.ipa",
+      "size": 28838427
+    }
+  ]
 }
