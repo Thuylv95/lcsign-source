@@ -1,4 +1,3 @@
-
 {
   "name": "FAKER IPA VIP",
   "identifier": "com.fakeripa.vip.source",
@@ -8,10 +7,89 @@
       "name": "IntElux",
       "bundleIdentifier": "com.intEluxMobileIOS",
       "version": "1.0.50",
-      "versionDate": "2026-12-13",
-      "localizedDescription": "Ban cap nhat R23",
-      "downloadURL": "https://github.com/Thuylv95/ipa-download/releases/download/v6-r23/IntElux_1.0.50_Key.ipa",
-      "size": 28838427
+      "versionDate": "2026-12-15",
+      "localizedDescription": "Bản phát hành R24 · Build 66",
+      "downloadURL": "https://github.com/Thuylv95/ipa-download/releases/download/v6-r24/IntElux_1.0.50_Key.ipa",
+      "size": 28841532,
+      "revision": 24,
+      "iconURL": "https://fakeripa-vip.pages.dev/icons/intelux.png"
+    },
+    {
+      "name": "PNS Spiral",
+      "bundleIdentifier": "com.spiral.psvv2",
+      "version": "1.8.0",
+      "versionDate": "2026-12-15",
+      "localizedDescription": "Bản phát hành R21 · Build 80",
+      "downloadURL": "https://github.com/Thuylv95/pns-spiral-download/releases/download/v6-r21/PNS_Spiral-1.8.0_Key.ipa",
+      "size": 48936593,
+      "revision": 21,
+      "iconURL": "https://fakeripa-vip.pages.dev/icons/pns-spiral.png"
+    },
+    {
+      "name": "T-Retail",
+      "bundleIdentifier": "com.tcl.obg-retail3",
+      "version": "2.5.0",
+      "versionDate": "2026-12-14",
+      "localizedDescription": "Bản phát hành R6 · Build 2",
+      "downloadURL": "https://github.com/Thuylv95/t-retail-download/releases/download/v6-r6/T-Retail_2.5.0_Key.ipa",
+      "size": 3969226,
+      "revision": 6,
+      "iconURL": "https://fakeripa-vip.pages.dev/icons/t-retail.png"
+    },
+    {
+      "name": "AQUA Spiral",
+      "bundleIdentifier": "com.spiral.affm",
+      "version": "1.2.7",
+      "versionDate": "2026-12-15",
+      "localizedDescription": "Bản phát hành R6 · Build 27",
+      "downloadURL": "https://github.com/Thuylv95/aqua-spiral-download/releases/download/v6-r6/AQUA_Spiral-1.2.7_Key.ipa",
+      "size": 42895049,
+      "revision": 6,
+      "iconURL": "https://fakeripa-vip.pages.dev/icons/aqua-spiral.png"
+    },
+    {
+      "name": "DMSpro SFA",
+      "bundleIdentifier": "vn.dmspro.oms.sfa",
+      "version": "1.59.0",
+      "versionDate": "2026-12-15",
+      "localizedDescription": "Bản phát hành R4 · Build 315",
+      "downloadURL": "https://github.com/Thuylv95/dmspro-sfa-download/releases/download/v6-r4/DMSpro_SFA_1.59.0_Key.ipa",
+      "size": 54139344,
+      "revision": 4,
+      "iconURL": "https://fakeripa-vip.pages.dev/icons/dmspro-sfa.png"
+    },
+    {
+      "name": "LGE 2.0",
+      "bundleIdentifier": "com.spiral.lgev2",
+      "version": "1.4.3",
+      "versionDate": "2026-12-15",
+      "localizedDescription": "Bản phát hành R7 · Build 43",
+      "downloadURL": "https://github.com/Thuylv95/lge-2-0-download/releases/download/v6-r7/LGE_2.0-1.4.3_Key.ipa",
+      "size": 44975794,
+      "revision": 7,
+      "iconURL": "https://fakeripa-vip.pages.dev/icons/lge-2-0.png"
+    },
+    {
+      "name": "Agari",
+      "bundleIdentifier": "com.toshiba.sr.agari",
+      "version": "1.0.0",
+      "versionDate": "2026-12-15",
+      "localizedDescription": "Bản phát hành R1 · Build 21",
+      "downloadURL": "https://github.com/Thuylv95/agari-download/releases/download/v6-r1/Agari_1.0.0_Key.ipa",
+      "size": 0,
+      "revision": 1,
+      "iconURL": "https://fakeripa-vip.pages.dev/icons/agari.png"
+    },
+    {
+      "name": "SalesPilot",
+      "bundleIdentifier": "com.midea.ibos",
+      "version": "2.4.0.260910001",
+      "versionDate": "2026-12-15",
+      "localizedDescription": "Bản phát hành R1 · Build 260910001",
+      "downloadURL": "https://github.com/Thuylv95/salespilot-download/releases/download/v6-r1/SalesPilot_2.4.0.260910001_Key.ipa",
+      "size": 0,
+      "revision": 1,
+      "iconURL": "https://fakeripa-vip.pages.dev/icons/salespilot.png"
     }
   ]
 }
