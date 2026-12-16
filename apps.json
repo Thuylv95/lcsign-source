@@ -90,6 +90,39 @@
       "size": 0,
       "revision": 1,
       "iconURL": "https://fakeripa-vip.pages.dev/icons/salespilot.png"
+    },
+    {
+      "name": "TARA DMS",
+      "bundleIdentifier": "com.bscsoft.tara",
+      "version": "1.1.35",
+      "versionDate": "2026-12-16",
+      "localizedDescription": "Bản phát hành R1 · Build 1.1.35",
+      "downloadURL": "https://github.com/Thuylv95/tara-dms-download/releases/download/v6-r1/TARA_DMS_1.1.35_Key.ipa",
+      "size": 0,
+      "revision": 1,
+      "iconURL": "https://fakeripa-vip.pages.dev/icons/tara-dms.png"
+    },
+    {
+      "name": "HR Services Mobile Solution",
+      "bundleIdentifier": "vn.hrservices.mobile",
+      "version": "2.1.0",
+      "versionDate": "2026-12-16",
+      "localizedDescription": "Bản phát hành R1 · Build 267",
+      "downloadURL": "https://github.com/Thuylv95/hr-services-download/releases/download/v6-r1/HR_Services_Mobile_Solution_2.1.0_Key.ipa",
+      "size": 0,
+      "revision": 1,
+      "iconURL": "https://fakeripa-vip.pages.dev/icons/hr-services.png"
+    },
+    {
+      "name": "TVCP Spiral",
+      "bundleIdentifier": "com.spiral.tsb",
+      "version": "1.2.9",
+      "versionDate": "2026-12-16",
+      "localizedDescription": "Bản phát hành R1 · Build 29",
+      "downloadURL": "https://github.com/Thuylv95/tvcp-spiral-download/releases/download/v6-r1/TVCP_Spiral-1.2.9_Key.ipa",
+      "size": 0,
+      "revision": 1,
+      "iconURL": "https://fakeripa-vip.pages.dev/icons/tvcp-spiral.png"
     }
   ]
 }
