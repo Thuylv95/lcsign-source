@@ -1,4 +1,3 @@
-
 [
   {"name":"IntElux","bundleIdentifier":"com.intEluxMobileIOS","repo":"Thuylv95/ipa-download","enabled":true},
   {"name":"PNS Spiral","bundleIdentifier":"com.spiral.psvv2","repo":"Thuylv95/pns-spiral-download","enabled":true},
@@ -7,5 +6,6 @@
   {"name":"DMSpro SFA","bundleIdentifier":"vn.dmspro.oms.sfa","repo":"Thuylv95/dmspro-sfa-download","enabled":true},
   {"name":"LGE 2.0","bundleIdentifier":"com.spiral.lgev2","repo":"Thuylv95/lge-2-0-download","enabled":true},
   {"name":"Agari","bundleIdentifier":"com.toshiba.sr.agari","repo":"Thuylv95/agari-download","enabled":true,"originalAsset":"Agari_1.0.0.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/agari.png"},
-  {"name":"SalesPilot","bundleIdentifier":"com.midea.ibos","repo":"Thuylv95/salespilot-download","enabled":true,"originalAsset":"SalesPilot_2.4.0.260910001.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/salespilot.png"}
+  {"name":"SalesPilot","bundleIdentifier":"com.midea.ibos","repo":"Thuylv95/salespilot-download","enabled":true,"originalAsset":"SalesPilot_2.4.0.260910001.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/salespilot.png"},
+  {"name":"TARA DMS","bundleIdentifier":"com.bscsoft.tara","repo":"Thuylv95/tara-dms-download","enabled":true,"originalAsset":"TARA DMS_1.1.35.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/tara-dms.png"}
 ]
