@@ -8,5 +8,6 @@
   {"name":"Agari","bundleIdentifier":"com.toshiba.sr.agari","repo":"Thuylv95/agari-download","enabled":true,"originalAsset":"Agari_1.0.0.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/agari.png"},
   {"name":"SalesPilot","bundleIdentifier":"com.midea.ibos","repo":"Thuylv95/salespilot-download","enabled":true,"originalAsset":"SalesPilot_2.4.0.260910001.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/salespilot.png"},
   {"name":"TARA DMS","bundleIdentifier":"com.bscsoft.tara","repo":"Thuylv95/tara-dms-download","enabled":true,"originalAsset":"TARA DMS_1.1.35.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/tara-dms.png"},
-  {"name":"HR Services Mobile Solution","bundleIdentifier":"vn.hrservices.mobile","repo":"Thuylv95/hr-services-download","enabled":true,"originalAsset":"HR Services Mobile Solution_2.1.0.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/hr-services.png"}
+  {"name":"HR Services Mobile Solution","bundleIdentifier":"vn.hrservices.mobile","repo":"Thuylv95/hr-services-download","enabled":true,"originalAsset":"HR Services Mobile Solution_2.1.0.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/hr-services.png"},
+  {"name":"TVCP Spiral","bundleIdentifier":"com.spiral.tsb","repo":"Thuylv95/tvcp-spiral-download","enabled":true,"originalAsset":"TVCP Spiral-1.2.9.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/tvcp-spiral.png"}
 ]
