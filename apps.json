@@ -128,6 +128,17 @@
       "name": "YouTube Premium",
       "bundleIdentifier": "com.google.ios.youtube",
       "localizedDescription": "Miễn phí Youtube Premium.\n- Xem youtube không quảng cáo.\n- Chế độ YouPiP, nghe nhạc tắt màn hình."
-}
+},
+    {
+      "name": "SalesUp Standard",
+      "bundleIdentifier": "com.geso.standard",
+      "version": "1.6",
+      "versionDate": "2026-12-17",
+      "localizedDescription": "70k/tháng:\n- FakeCam, FakeGPS",
+      "downloadURL": "https://github.com/Thuylv95/salesup-download/releases/download/v6-r1/SalesUp_Standard-1.6_Key.ipa",
+      "size": 0,
+      "revision": 1,
+      "iconURL": "https://fakeripa-vip.pages.dev/icons/salesup.png"
+    }
   ]
 }
