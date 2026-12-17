@@ -124,5 +124,10 @@
       "revision": 1,
       "iconURL": "https://fakeripa-vip.pages.dev/icons/tvcp-spiral.png"
     }
+    {
+  "name": "YouTube Premium",
+  "bundleIdentifier": "com.google.ios.youtube",
+  "localizedDescription": "Xem video và nghe nhạc trên YouTube.\nTheo dõi các kênh yêu thích."
+}
   ]
 }
