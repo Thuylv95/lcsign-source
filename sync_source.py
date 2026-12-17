@@ -25,7 +25,20 @@ def entry(app, release):
     title = re.fullmatch(r'IPA (' + VERSION + r') \((' + BUILD + r')\) - ' + re.escape(tag), release.get('name') or '')
     if not rev or not title or release.get('draft') is not False or release.get('prerelease') is not False:
         raise ValueError('Release/tag/title does not match the approved format')
-    assets = [a for a in release.get('assets', []) if re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]{0,150}_Key\.ipa', a.get('name','')) and a.get('state') == 'uploaded']
+    # A plain IPA is selected only when this entry explicitly names the asset.
+    # Do not change the default selection of existing applications.
+    if 'plainAsset' in app:
+        filename = app['plainAsset']
+        if (not isinstance(filename, str)
+                or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]{0,150}\.ipa', filename)
+                or filename.lower().endswith('_key.ipa')):
+            raise ValueError('plainAsset must name a plain .ipa file, e.g. MyApp.ipa')
+        assets = [a for a in release.get('assets', [])
+                  if a.get('name') == filename and a.get('state') == 'uploaded']
+    else:
+        assets = [a for a in release.get('assets', [])
+                  if re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]{0,150}_Key\.ipa', a.get('name',''))
+                  and a.get('state') == 'uploaded']
     if len(assets) != 1:
         raise ValueError('Expected exactly one uploaded IPA asset')
     asset = assets[0]
