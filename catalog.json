@@ -16,5 +16,6 @@
     "repo": "Thuylv95/lcsign-source",
     "enabled": true,
     "plainAsset": "YouTube_Premium.ipa"
-  }
+  },
+  {"name":"SalesUp Standard","bundleIdentifier":"com.geso.standard","repo":"Thuylv95/salesup-download","enabled":true,"originalAsset":"SalesUp Standard-1.6.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/salesup.png"}
 ]
