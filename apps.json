@@ -125,9 +125,9 @@
       "iconURL": "https://fakeripa-vip.pages.dev/icons/tvcp-spiral.png"
     },
     {
-  "name": "YouTube Premium",
-  "bundleIdentifier": "com.google.ios.youtube",
-  "localizedDescription": "Xem video và nghe nhạc trên YouTube.\nTheo dõi các kênh yêu thích."
+      "name": "YouTube Premium",
+      "bundleIdentifier": "com.google.ios.youtube",
+      "localizedDescription": "Miễn phí Youtube Premium.\n- Xem youtube không quảng cáo.\n- Chế độ YouPiP, nghe nhạc tắt màn hình."
 }
   ]
 }
