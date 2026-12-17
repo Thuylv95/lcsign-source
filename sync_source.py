@@ -44,7 +44,32 @@ def entry(app, release):
         result['iconURL'] = app['iconURL']
     return result
 
+def custom_descriptions(path):
+    """Only import hand-written descriptions. Keep release data authoritative."""
+    if not path.is_file():
+        return {}
+    source = json.loads(path.read_text(encoding='utf-8-sig'))
+    rows = source.get('apps') if isinstance(source, dict) else None
+    if not isinstance(rows, list):
+        raise ValueError('apps.json must have an apps array')
+    custom = {}
+    for row in rows:
+        bundle = row.get('bundleIdentifier')
+        text = row.get('localizedDescription')
+        if not bundle or not isinstance(text, str) or not text.strip():
+            continue
+        text = text.strip()
+        # Older apps.json files contain generated release labels. Refresh those
+        # from the current release even when the stored revision is out of date.
+        if re.fullmatch(r'Bản phát hành R[0-9]+ · Build ' + BUILD, text):
+            continue
+        if bundle in custom:
+            raise ValueError(f'Duplicate custom description in apps.json for {bundle}')
+        custom[bundle] = text
+    return custom
+
 def main():
+    descriptions = custom_descriptions(ROOT/'apps.json')
     config = json.loads((ROOT/'catalog.json').read_text(encoding='utf-8'))
     active = [a for a in config if a.get('enabled') is True]
     if not active or len({a['bundleIdentifier'] for a in active}) != len(active):
@@ -54,6 +79,9 @@ def main():
     for app in active:
         try:
             item = entry(app, get_release(app['repo']))
+            bundle = item['bundleIdentifier']
+            if bundle in descriptions:
+                item['localizedDescription'] = descriptions[bundle]
             entries.append(item)
             print(f"OK: {item['name']} {item['version']} R{item['revision']} ({item['size']} bytes)")
         except Exception as e:
