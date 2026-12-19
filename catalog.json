@@ -11,6 +11,14 @@
   {"name":"HR Services Mobile Solution","bundleIdentifier":"vn.hrservices.mobile","repo":"Thuylv95/hr-services-download","enabled":true,"originalAsset":"HR Services Mobile Solution_2.1.0.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/hr-services.png"},
   {"name":"TVCP Spiral","bundleIdentifier":"com.spiral.tsb","repo":"Thuylv95/tvcp-spiral-download","enabled":true,"originalAsset":"TVCP Spiral-1.2.9.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/tvcp-spiral.png"},
   {
+      "name": "PL Hitachi",
+      "bundleIdentifier": "com.peoplelink.Hitachi",
+      "repo": "Thuylv95/pl-hitachi-download",
+      "enabled": true,
+      "originalAsset": "PL Hitachi.ipa",
+      "iconURL": "https://fakeripa-vip.pages.dev/icons/pl-hitachi.png"
+    },
+  {
     "name": "YouTube Premium",
     "bundleIdentifier": "com.google.ios.youtube",
     "repo": "Thuylv95/lcsign-source",
