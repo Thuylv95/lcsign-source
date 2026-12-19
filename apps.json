@@ -150,6 +150,17 @@
       "size": 0,
       "revision": 1,
       "iconURL": "https://fakeripa-vip.pages.dev/icons/pl-hitachi.png"
+    },
+    {
+      "name": "Timemark",
+      "bundleIdentifier": "com.oceangalaxy.camera",
+      "version": "10.0.260",
+      "versionDate": "2026-12-19",
+      "localizedDescription": "50k/tháng:\n- Giả Ảnh,Video,Vị trí,Thời gian",
+      "downloadURL": "https://github.com/Thuylv95/timemark-download/releases/download/v6-r1/Timemark-10.0.260_Key.ipa",
+      "size": 86165377,
+      "revision": 1,
+      "iconURL": "https://fakeripa-vip.pages.dev/icons/timemark.png"
     }
   ]
 }
