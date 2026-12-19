@@ -139,6 +139,17 @@
       "size": 0,
       "revision": 1,
       "iconURL": "https://fakeripa-vip.pages.dev/icons/salesup.png"
+    },
+    {
+      "name": "PL Hitachi",
+      "bundleIdentifier": "com.peoplelink.Hitachi",
+      "version": "35",
+      "versionDate": "2026-12-19",
+      "localizedDescription": "70k/tháng:\n- FakeCam, FakeGPS",
+      "downloadURL": "https://github.com/Thuylv95/pl-hitachi-download/releases/download/v6-r1/PL_Hitachi_Key.ipa",
+      "size": 0,
+      "revision": 1,
+      "iconURL": "https://fakeripa-vip.pages.dev/icons/pl-hitachi.png"
     }
   ]
 }
