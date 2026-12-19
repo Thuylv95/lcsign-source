@@ -25,5 +25,14 @@
     "enabled": true,
     "plainAsset": "YouTube_Premium.ipa"
   },
-  {"name":"SalesUp Standard","bundleIdentifier":"com.geso.standard","repo":"Thuylv95/salesup-download","enabled":true,"originalAsset":"SalesUp Standard-1.6.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/salesup.png"}
+  {"name":"SalesUp Standard","bundleIdentifier":"com.geso.standard","repo":"Thuylv95/salesup-download","enabled":true,"originalAsset":"SalesUp Standard-1.6.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/salesup.png"},
+  {
+      "name": "Timemark",
+      "bundleIdentifier": "com.oceangalaxy.camera",
+      "repo": "Thuylv95/timemark-download",
+      "enabled": true,
+      "originalAsset": "Timemark-10.0.260.ipa",
+      "localizedDescription": "50k/tháng",
+      "iconURL": "https://fakeripa-vip.pages.dev/icons/timemark.png"
+    }
 ]
