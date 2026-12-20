@@ -37,9 +37,6 @@
   {
       "name": "Film4k",
       "bundleIdentifier": "com.film4k.app",
-      "developerName": "Film4k",
-      "subtitle": "Xem phim 4K, truyền hình & thể thao trực tiếp",
-      "localizedDescription": "Ứng dụng xem phim 4K, truyền hình và thể thao trực tiếp..",
       "iconURL": "https://fakeripa-vip.pages.dev/icons/film4k.png",
       "tintColor": "#D4AF37",
       "repo": "Thuylv95/film4k-download"
