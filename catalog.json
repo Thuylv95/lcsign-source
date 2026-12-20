@@ -11,13 +11,13 @@
   {"name":"HR Services Mobile Solution","bundleIdentifier":"vn.hrservices.mobile","repo":"Thuylv95/hr-services-download","enabled":true,"originalAsset":"HR Services Mobile Solution_2.1.0.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/hr-services.png"},
   {"name":"TVCP Spiral","bundleIdentifier":"com.spiral.tsb","repo":"Thuylv95/tvcp-spiral-download","enabled":true,"originalAsset":"TVCP Spiral-1.2.9.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/tvcp-spiral.png"},
   {
-      "name": "PL Hitachi",
-      "bundleIdentifier": "com.peoplelink.Hitachi",
-      "repo": "Thuylv95/pl-hitachi-download",
-      "enabled": true,
-      "originalAsset": "PL Hitachi.ipa",
-      "iconURL": "https://fakeripa-vip.pages.dev/icons/pl-hitachi.png"
-    },
+    "name": "PL Hitachi",
+    "bundleIdentifier": "com.peoplelink.Hitachi",
+    "repo": "Thuylv95/pl-hitachi-download",
+    "enabled": true,
+    "originalAsset": "PL Hitachi.ipa",
+    "iconURL": "https://fakeripa-vip.pages.dev/icons/pl-hitachi.png"
+  },
   {
     "name": "YouTube Premium",
     "bundleIdentifier": "com.google.ios.youtube",
@@ -27,18 +27,20 @@
   },
   {"name":"SalesUp Standard","bundleIdentifier":"com.geso.standard","repo":"Thuylv95/salesup-download","enabled":true,"originalAsset":"SalesUp Standard-1.6.ipa","iconURL":"https://fakeripa-vip.pages.dev/icons/salesup.png"},
   {
-      "name": "Timemark",
-      "bundleIdentifier": "com.oceangalaxy.camera",
-      "repo": "Thuylv95/timemark-download",
-      "enabled": true,
-      "originalAsset": "Timemark-10.0.260.ipa",
-      "iconURL": "https://fakeripa-vip.pages.dev/icons/timemark.png"
-    },
+    "name": "Timemark",
+    "bundleIdentifier": "com.oceangalaxy.camera",
+    "repo": "Thuylv95/timemark-download",
+    "enabled": true,
+    "originalAsset": "Timemark-10.0.260.ipa",
+    "iconURL": "https://fakeripa-vip.pages.dev/icons/timemark.png"
+  },
   {
-      "name": "Film4k",
-      "bundleIdentifier": "com.film4k.app",
-      "iconURL": "https://fakeripa-vip.pages.dev/icons/film4k.png",
-      "tintColor": "#D4AF37",
-      "repo": "Thuylv95/film4k-download"
-    }
+    "name": "Film4k",
+    "bundleIdentifier": "com.film4k.app",
+    "repo": "Thuylv95/film4k-download",
+    "enabled": true,
+    "plainAsset": "Film4k.ipa",
+    "iconURL": "https://raw.githubusercontent.com/Thuylv95/lcsign-source/main/film4k.png",
+    "tintColor": "#D4AF37"
+  }
 ]
