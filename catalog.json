@@ -40,7 +40,7 @@
     "repo": "Thuylv95/film4k-download",
     "enabled": true,
     "plainAsset": "Film4k.ipa",
-    "iconURL": "https://raw.githubusercontent.com/Thuylv95/lcsign-source/main/film4k.png",
+    "iconURL": "https://github.com/Thuylv95/film4k-download/releases/download/v1.0.1/film4k.png",
     "tintColor": "#D4AF37"
   }
 ]
