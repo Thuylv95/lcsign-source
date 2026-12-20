@@ -128,7 +128,7 @@
       "name": "YouTube Premium",
       "bundleIdentifier": "com.google.ios.youtube",
       "localizedDescription": "Miễn phí Youtube Premium.\n- Xem youtube không quảng cáo.\n- Chế độ YouPiP, nghe nhạc tắt màn hình."
-},
+    },
     {
       "name": "SalesUp Standard",
       "bundleIdentifier": "com.geso.standard",
@@ -162,15 +162,18 @@
       "revision": 1,
       "iconURL": "https://fakeripa-vip.pages.dev/icons/timemark.png"
     },
-      {
+    {
       "name": "Film4k",
       "bundleIdentifier": "com.film4k.app",
       "developerName": "Film4k",
       "subtitle": "Xem phim 4K, truyền hình & thể thao trực tiếp",
-      "localizedDescription": "Miễn phí\n- Ứng dụng xem phim 4K, truyền hình và thể thao trực tiếp..",
-      "iconURL": "https://fakeripa-vip.pages.dev/icons/film4k.png",
-      "tintColor": "#D4AF37",
-      "repo": "Thuylv95/film4k-download"
+      "version": "1.0.1",
+      "versionDate": "2026-12-20",
+      "localizedDescription": "Miễn phí\n- Ứng dụng xem phim 4K, truyền hình và thể thao trực tiếp.",
+      "downloadURL": "https://github.com/Thuylv95/film4k-download/releases/download/v1.0.1/Film4k.ipa",
+      "size": 8250096,
+      "iconURL": "https://github.com/Thuylv95/film4k-download/releases/download/v1.0.1/film4k.png",
+      "tintColor": "#D4AF37"
     }
   ]
 }
