@@ -42,5 +42,13 @@
     "plainAsset": "Film4k.ipa",
     "iconURL": "https://github.com/Thuylv95/film4k-download/releases/download/v6-r1/film4k.png",
     "tintColor": "#D4AF37"
+  },
+  {
+    "name": "vChat",
+    "bundleIdentifier": "com.vivo.mp",
+    "repo": "Thuylv95/vchat-download",
+    "enabled": true,
+    "originalAsset": "vChat-6.2.5.ipa",
+    "iconURL": "https://fakeripa-vip.pages.dev/icons/vchat.png"
   }
 ]
