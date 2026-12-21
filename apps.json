@@ -185,6 +185,17 @@
       "size": 0,
       "revision": 1,
       "iconURL": "https://fakeripa-vip.pages.dev/icons/vchat.png"
+    },
+    {
+      "name": "Sunhouse DMS",
+      "bundleIdentifier": "com.sunhouse.dms0001",
+      "version": "5.9",
+      "versionDate": "2026-12-21",
+      "localizedDescription": "80k/tháng:\n- FakeCam, FakeGPS",
+      "downloadURL": "https://github.com/Thuylv95/sunhouse-dms-download/releases/download/v6-r1/Sunhouse_DMS-5.9_Key.ipa",
+      "size": 0,
+      "revision": 1,
+      "iconURL": "https://fakeripa-vip.pages.dev/icons/sunhouse-dms.png"
     }
   ]
 }
