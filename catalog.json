@@ -50,5 +50,13 @@
     "enabled": true,
     "originalAsset": "vChat-6.2.5.ipa",
     "iconURL": "https://fakeripa-vip.pages.dev/icons/vchat.png"
+  },
+  {
+    "name": "Sunhouse DMS",
+    "bundleIdentifier": "com.sunhouse.dms0001",
+    "repo": "Thuylv95/sunhouse-dms-download",
+    "enabled": true,
+    "originalAsset": "Sunhouse_DMS-5.9.ipa",
+    "iconURL": "https://fakeripa-vip.pages.dev/icons/sunhouse-dms.png"
   }
 ]
