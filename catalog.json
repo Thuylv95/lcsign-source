@@ -58,5 +58,11 @@
     "enabled": true,
     "originalAsset": "Sunhouse_DMS-5.9.ipa",
     "iconURL": "https://fakeripa-vip.pages.dev/icons/sunhouse-dms.png"
-  }
+  },
+  {
+  "name": "Xiaomi Retail",
+  "bundleIdentifier": "com.mi.global.retailrevolution.db",
+  "repo": "Thuylv95/xiaomi-retail-download",
+  "iconURL": "https://fakeripa-vip.pages.dev/icons/xiaomi-retail.png"
+}
 ]
