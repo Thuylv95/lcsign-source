@@ -196,6 +196,17 @@
       "size": 0,
       "revision": 1,
       "iconURL": "https://fakeripa-vip.pages.dev/icons/sunhouse-dms.png"
-    }
+    },
+    {
+  "name": "Xiaomi Retail",
+  "bundleIdentifier": "com.mi.global.retailrevolution.db",
+  "version": "0.1.41",
+  "versionDate": "2026-12-22",
+  "localizedDescription": "80k/tháng:\n- FakeCam, FakeGPS",
+  "downloadURL": "https://github.com/Thuylv95/xiaomi-retail-download/releases/download/v6-r1/Xiaomi_Retail-0.1.41_Key.ipa",
+  "size": 0,
+  "revision": 1,
+  "iconURL": "https://fakeripa-vip.pages.dev/icons/xiaomi-retail.png"
+}
   ]
 }
