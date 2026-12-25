@@ -66,5 +66,14 @@
     "enabled": true,
     "originalAsset": "Xiaomi_Retail-0.1.41.ipa",
     "iconURL": "https://fakeripa-vip.pages.dev/icons/xiaomi-retail.png"
-  }
+  },
+  {
+    "name": "LuXuBu TV",
+    "bundleIdentifier": "app.luxubu.ios",
+    "repo": "Thuylv95/luxubutv-download",
+    "enabled": true,
+    "plainAsset": "LuXuBuTV.ipa",
+    "iconURL": "https://github.com/Thuylv95/luxubutv-download/releases/download/v6-r1/luxubutv.png",
+    "tintColor": "#FF6A00"
+  },
 ]
