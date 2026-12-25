@@ -207,6 +207,17 @@
       "size": 0,
       "revision": 2,
       "iconURL": "https://fakeripa-vip.pages.dev/icons/xiaomi-retail.png"
-    }
+    },
+    {
+      "name": "LuXuBu TV",
+      "bundleIdentifier": "app.luxubu.ios",
+      "version": "1.0.5",
+      "versionDate": "2026-12-25",
+      "localizedDescription": "Miễn phí trải nghiệm:\n- Xem bóng đá, truyền hình & kho Film 4k",
+      "downloadURL": "https://github.com/Thuylv95/luxubutv-download/releases/download/v6-r1/LuXuBuTV.ipa",
+      "size": 3364905,
+      "iconURL": "https://github.com/Thuylv95/luxubutv-download/releases/download/v6-r1/luxubutv.png",
+      "tintColor": "#FF6A00"
+    },
   ]
 }
